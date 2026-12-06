@@ -1,0 +1,8 @@
+United States#//#USD#//#US Dollar#//#1.000000
+Egypt#//#EGP#//#Egyptian Pound#//#48.500000
+European Union#//#EUR#//#Euro#//#0.920000
+United Kingdom#//#GBP#//#British Pound Sterling#//#0.790000
+Japan#//#JPY#//#Japanese Yen#//#149.800000
+Saudi Arabia#//#SAR#//#Saudi Riyal#//#3.750000
+United Arab Emirates#//#AED#//#UAE Dirham#//#3.672500
+Canada#//#CAD#//#Canadian Dollar#//#1.360000
