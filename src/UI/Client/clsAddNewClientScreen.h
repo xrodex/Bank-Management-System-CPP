@@ -28,7 +28,7 @@ private:
         Client.PinCode = clsInputValidate::ReadString();
 
         cout << "\t\t\t  Account Balance : ";
-        Client.AccountBalance = clsInputValidate::ReadFloatNumber();
+        Client.AccountBalance = clsInputValidate::ReadNumber<double>();
     }
 
     static void _PrintClient(clsBankClient Client)
