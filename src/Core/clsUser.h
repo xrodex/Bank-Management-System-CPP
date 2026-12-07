@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 #include <iostream>
 #include <string>
 #include "clsPerson.h"
@@ -310,6 +310,7 @@ public:
             {
                 return enSaveResults::svFaildEmptyObject;
             }
+            break;
         }
 
         case enMode::UpdateMode:
@@ -338,7 +339,7 @@ public:
             break;
         }
         }
-
+        return enSaveResults::svFaildEmptyObject;
     }
 
     static bool IsUserExist(string UserName)
