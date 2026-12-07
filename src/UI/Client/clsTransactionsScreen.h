@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 #include <iostream>
 #include "clsScreen.h"
 #include "clsInputValidate.h"
@@ -129,7 +129,7 @@ public:
 
     static void ShowTransactionsMenue()
     {
-        if (!CheckAccessRights(clsUser::enPermissions::pListClients))
+        if (!CheckAccessRights(clsUser::enPermissions::pTranactions))
         {
             return;
         }
