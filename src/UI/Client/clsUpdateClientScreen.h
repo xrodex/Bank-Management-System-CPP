@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 #include <iostream>
 #include "clsScreen.h"
 #include "clsPerson.h"
@@ -50,7 +50,7 @@ public:
 
     static void ShowUpdateClientScreen()
     {
-        if (!CheckAccessRights(clsUser::enPermissions::pListClients))
+        if (!CheckAccessRights(clsUser::enPermissions::pUpdateClients))
         {
             return;
         }
